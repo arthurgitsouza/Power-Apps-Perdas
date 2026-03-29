@@ -1,0 +1,106 @@
+{
+  "ComponentIndexes": {},
+  "ControlUniqueGuids": {},
+  "ControlUniqueIds": {
+    "App": 1,
+    "Button1_1": 10,
+    "Button1_2": 11,
+    "Group2": 13,
+    "Group3": 12,
+    "Host": 3,
+    "Image1": 5,
+    "Image2": 6,
+    "Label1": 7,
+    "Label1_1": 8,
+    "Label2": 9,
+    "Screen_atividades": 14,
+    "Screen1": 4
+  },
+  "FunctionParamsInvariantScripts": {},
+  "FunctionParamsInvariantScriptsOnInstances": {},
+  "HeaderLastSavedDateTimeUTC": "03/28/2026 22:26:36",
+  "IsLegacyComponentAllowGlobalScopeCase": false,
+  "LocalConnectionIDReferences": {},
+  "LocalDatabaseReferencesAsEmpty": true,
+  "LocalResourceFileNames": {
+    "Designer (2)": "76692bc8-5462-4f6c-8bde-499a70d20e54.png",
+    "logo": "2b07954c-d66c-48d8-8c5c-966bedeace39.png"
+  },
+  "LocalResourceRootPaths": {
+    "Designer (2)": "https://dsprdil109eus.blob.core.windows.net/60fc5e1e-cfc8-45d6-8c0d-e3c7b336ec02-1/resource/NzY2OTJiYzgtNTQ2Mi00ZjZjLThiZGUtNDk5YTcwZDIwZTU0.png?skoid=58690ece-ec83-4ce2-9ce8-883d4d6a54ee&sktid=975f013f-7f24-47e8-a7d3-abc4752bf346&skt=2026-03-28T22%3A22%3A20Z&ske=2026-03-29T22%3A37%3A20Z&sks=b&skv=2023-01-03&sv=2023-01-03&spr=https&se=2026-03-29T22%3A37%3A20Z&sr=b&sp=r&sig=yzsN6vWKebKlvRtvJGRRBKcDlJ8IyX%2BJxExemrGCiqM%3D",
+    "logo": "https://dsprdil109eus.blob.core.windows.net/60fc5e1e-cfc8-45d6-8c0d-e3c7b336ec02-1/resource/MmIwNzk1NGMtZDY2Yy00OGQ4LThjNWMtOTY2YmVkZWFjZTM5.png?skoid=58690ece-ec83-4ce2-9ce8-883d4d6a54ee&sktid=975f013f-7f24-47e8-a7d3-abc4752bf346&skt=2026-03-28T22%3A22%3A20Z&ske=2026-03-29T22%3A37%3A20Z&sks=b&skv=2023-01-03&sv=2023-01-03&spr=https&se=2026-03-29T22%3A37%3A20Z&sr=b&sp=r&sig=xGIS91lJo95u42WdE0XQHe0nEwRsu2mwzq3pj%2BgknI8%3D"
+  },
+  "OrderComponentMetadata": {},
+  "OrderComponentTemplate": {},
+  "OrderDataSource": {},
+  "OrderGroupControls": {
+    "Group2": {
+      "Button1_1": 1,
+      "Button1_2": 2,
+      "Label2": 0
+    },
+    "Group3": {
+      "Image2": 2,
+      "Label1": 1,
+      "Label1_1": 0
+    }
+  },
+  "OrderPcfTemplate": {},
+  "OrderTemplate": {},
+  "OrderXMLTemplate": {
+    "button": 2,
+    "image": 0,
+    "label": 1
+  },
+  "OverridablePropertiesEntry": {
+    "App": {},
+    "Button1_1": {},
+    "Button1_2": {},
+    "Group2": {},
+    "Group3": {},
+    "Host": {},
+    "Image1": {},
+    "Image2": {},
+    "Label1": {},
+    "Label1_1": {},
+    "Label2": {},
+    "Screen_atividades": {},
+    "Screen1": {}
+  },
+  "PCFDynamicSchemaForIRRetrievalEntry": {},
+  "PCFTemplateEntry": {},
+  "PublishOrderIndices": {
+    "App": 0,
+    "Button1_1": 7,
+    "Button1_2": 8,
+    "Group2": 6,
+    "Group3": 1,
+    "Host": 0,
+    "Image1": 0,
+    "Image2": 2,
+    "Label1": 3,
+    "Label1_1": 4,
+    "Label2": 5,
+    "Screen_atividades": 0,
+    "Screen1": 0
+  },
+  "ResourcesJsonIndices": {
+    "Image-Designer (2)": 0,
+    "Image-logo": 2,
+    "Image-SampleImage": 1
+  },
+  "RuleScreenIdWithoutScreen": {},
+  "TemplateVersions": {},
+  "VolatileProperties": {
+    "AnalysisLoadTime": 0.1321607,
+    "ControlCount": {
+      "button": 2,
+      "group": 2,
+      "image": 2,
+      "label": 3,
+      "screen": 2
+    },
+    "DeserializationLoadTime": 0.7905174
+  },
+  "WasLocalDatabaseReferencesEmpty": true
+}
